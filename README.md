@@ -5,4 +5,4 @@ Social Bias in Low-Resource Languages".
 
 This code will assist future research to assess social bias more carefully in low-resource languages.
 
-The code will be updated soon.
+The code for Operational Metrics is being finalised and will be available soon.
